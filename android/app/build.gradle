@@ -2,7 +2,8 @@ plugins { id 'com.android.application' }
 android {
  namespace 'com.melodix.app'
  compileSdk 35
- defaultConfig { applicationId 'com.melodix.app'; minSdk 23; targetSdk 35; versionCode 12; versionName '7.6' }
+ defaultConfig { applicationId 'com.melodix.app'; minSdk 23; targetSdk 35; versionCode 13; versionName '7.7' }
  buildTypes { release { minifyEnabled false } }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
 }
+dependencies { implementation 'androidx.webkit:webkit:1.12.1' }
